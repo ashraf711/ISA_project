@@ -12,4 +12,16 @@ This project was developed as part of a **Computer Architecture / ISA design cou
 
 ## Report
 
-A detailed explanation of the architecture, instruction set, design decisions, and implementation is provided in the project report:
+A detailed explanation of the architecture, instruction set, design decisions, and implementation is provided in the project report: isa_final_report.pdf
+
+
+The report includes:
+- ISA design and instruction formats
+- CPU datapath architecture
+- Module descriptions
+- Implementation details
+- Testing and verification
+
+## Author
+
+Md Ashraf Hossain Ifty
