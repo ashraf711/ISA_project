@@ -1,0 +1,8 @@
+0000    // [0] NOP
+2205    // [1] ORI  r1, r0, 5
+2404    // [2] ORI  r2, r0, 4
+9006    // [3] JAL  6      (call func at address 6)
+5602    // [4] SW   r3, 2(r0)  (after return, store result)
+a000    // [5] HALT
+0650    // [6] ADD  r3, r1, r2 (func: r3 = r1 + r2)
+01e5    // [7] JR   r7         (return to caller)

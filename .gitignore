@@ -1,0 +1,38 @@
+# Simulation / waveform files
+*.vcd
+*.wlf
+*.log
+*.jou
+*.pb
+transcript
+
+# Vivado / Xilinx
+*.cache
+*.hw
+*.ip_user_files
+*.runs
+*.sim
+*.srcs
+*.xpr
+*.gen
+*.str
+*.tmp
+*.backup
+
+# Quartus / Intel
+db/
+incremental_db/
+output_files/
+*.qws
+*.qpf
+*.qsf.bak
+
+# ModelSim / Questa
+work/
+modelsim.ini
+
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
